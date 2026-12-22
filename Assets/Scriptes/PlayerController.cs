@@ -4,11 +4,15 @@ using System.Runtime.CompilerServices;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
-
+/// <summary>
+/// le code est partiellement inspiré de note du cours https://cours-alexandre-ouellet.github.io/jeux-3d/abc/gestion-camera/?h=d%C3%A9p#les-autres-mouvements
+/// la structure du code et gestion de l'input system
+/// </summary>
 [RequireComponent(typeof(Rigidbody))]
 [RequireComponent(typeof(Collider))]
 [RequireComponent(typeof(PlayerInput))]
 [RequireComponent(typeof(Animator))]
+
 public class PlayerController : MonoBehaviour
 {
     // les evenements

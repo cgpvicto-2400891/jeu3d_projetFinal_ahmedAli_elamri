@@ -4,6 +4,8 @@ using UnityEngine.Audio;
 // code inspiré et emprunté
 // source: notes du cours https://cours-alexandre-ouellet.github.io/jeux-3d/programmer/sons/?h=audio#utiliser-et-configurer-les-audiosource
 // sections: Exposer les paramètres et les modifier avec un script 
+// l'ia (chatgpt) m'a aidé à coder cette classe en expliquant AudioMixer, AudioSource et AudioClip ainsi les méthodes de l'AudioSource comme Play() stop() et PlayOneShot(AudioClip)
+// en montrant des exemples d'utilisation 
 public class GestionnaireAudio : MonoBehaviour
 {
     [SerializeField] private AudioMixer audioMixer;
